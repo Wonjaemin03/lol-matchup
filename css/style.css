@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f1420;
+  color: #e8e6e0;
+  font-family: "Pretendard", "Malgun Gothic", sans-serif;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+fieldset {
+  border: 1px solid #38425a;
+  border-radius: 8px;
+}
+
+label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 0;
+}
+
+select,
+button {
+  padding: 6px 10px;
+  border: 1px solid #38425a;
+  border-radius: 6px;
+  background: #1b2233;
+  color: inherit;
+  font: inherit;
+}
+
+select {
+  width: 70%;
+}
+
+button {
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.card {
+  margin-bottom: 12px;
+  padding: 16px;
+  border-left: 4px solid #c8aa6e;
+  border-radius: 8px;
+  background: #1b2233;
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.card p {
+  margin: 4px 0;
+  line-height: 1.6;
+}

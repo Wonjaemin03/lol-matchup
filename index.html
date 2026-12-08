@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>바텀 상성 노트</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>바텀 상성 노트</h1>
+
+    <section class="filters">
+      <fieldset>
+        <legend>우리 팀</legend>
+        <label>원딜 <select id="myAdc"></select></label>
+        <label>서폿 <select id="mySup"></select></label>
+      </fieldset>
+      <fieldset>
+        <legend>상대 팀</legend>
+        <label>원딜 <select id="enemyAdc"></select></label>
+        <label>서폿 <select id="enemySup"></select></label>
+      </fieldset>
+    </section>
+
+    <button id="reset" type="button">초기화</button>
+    <p id="count"></p>
+    <div id="list"></div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
